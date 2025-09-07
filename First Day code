@@ -1,0 +1,5 @@
+while True:  
+    r=int(input("enter radius of circle :"))
+    a= 22/7 * r * r
+    c= 2 * 22/7 * r
+    print("area of circle=", a , "circumference of circle =" , c)
